@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стив Джобс — Биография</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0e0e0e;
+    color: #fff;
+    overflow-x: hidden;
+    transition: 0.4s;
+    cursor: none;
+}
+
+.cursor {
+    width: 22px;
+    height: 22px;
+    background: rgba(0, 200, 255, 0.9);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: .2s;
+    z-index: 9999;
+    box-shadow: 0 0 20px #00eaff;
+}
+.cursor.big {
+    width: 40px;
+    height: 40px;
+    background: rgba(0, 255, 200, 0.9);
+}
+
+body.light {
+    background: #f3f3f3;
+    color: #111;
+}
+
+.parallax {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: url("https://i.imgur.com/1ZQZ1ZP.jpeg");
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 0.22;
+    z-index: -1;
+    filter: blur(2px);
+}
+
+nav {
+    text-align: center;
+    padding: 20px 0;
+}
+nav a {
+    color: #fff;
+    margin: 0 18px;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #4da3ff;
+}
+body.light nav a {
+    color: #111;
+}
+body.light nav a:hover {
+    color: #0066ff;
+}
+
+header {
+    text-align: center;
+    padding: 80px 20px 20px;
+}
+header h1 {
+    font-size: 3.2rem;
+    animation: fadeIn 1s ease;
+}
+
+.photo-big {
+    width: 450px;
+    border-radius: 20px;
+    display: block;
+    margin: 25px auto 50px;
+    box-shadow: 0 0 40px rgba(0,255,255,0.35);
+    animation: zoomIn 1.4s ease;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto 50px;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(30,30,30,0.78);
+    border-radius: 22px;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.08);
+    animation: slideUp 0.7s ease;
+}
+
+.card h2 {
+    font-size: 1.9rem;
+    border-left: 5px solid #4da3ff;
+    padding-left: 12px;
+    margin-bottom: 14px;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+}
+
+.themeToggle {
+    position: fixed;
+    top: 20px; right: 20px;
+    padding: 10px 15px;
+    background: #222;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+}
+body.light .themeToggle {
+    background: #fff;
+    color: #000;
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<div class="parallax"></div>
+
+<div class="themeToggle" onclick="toggleTheme()">🌙</div>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="bio.html">Биография</a>
+    <a href="innovations.html">Инновации</a>
+    <a href="quotes.html">Цитаты</a>
+</nav>
+
+<header>
+    <h1>Биография Стива Джобса</h1>
+
+</header>
+
+<div class="container">
+
+    <!-- FULL BIOGRAPHY HERE -->
+    <div class="card">
+        <h2>Ранние годы</h2>
+        <p>
+            Стивен Пол Джобс родился 24 февраля 1955 года. Его усыновили Пол и Клара Джобс – 
+            простая семья из Калифорнии. В детстве Стив проявлял огромную любознательность: 
+            разбирал механизмы, радиоприемники, электронику. В 12 лет он позвонил генеральному
+            директору Hewlett-Packard и получил работу на заводе – это был первый шаг в мир технологий.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Юность и Стив Возняк</h2>
+        <p>
+            В старшей школе Джобс познакомился со Стивом Возняком, блестящим инженером.
+            Позже они вместе создадут Apple.  
+            Джобс учился в колледже Рид, но бросил его, выбрав изучение каллиграфии и дизайна.  
+            Позднее он скажет: «У Mac красивые шрифты только благодаря этим занятиям».
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Основание Apple</h2>
+        <p>
+            В 1976 году, в гараже, Джобс и Возняк создали Apple.  
+            Apple I стал началом их пути, а Apple II — первым успешным массовым компьютером.  
+            Apple выросла стремительно: из гаража — в мировую корпорацию.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Macintosh — революция</h2>
+        <p>
+            В 1984 году вышел Macintosh — первый ПК с удобным графическим интерфейсом.  
+            Джобс мечтал создать компьютер для обычных людей, а не только инженеров.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Уход и создание NeXT</h2>
+        <p>
+            В 1985 году Джобса уволили из Apple. Он основал компанию NeXT, создавшую мощную платформу,
+            которая позже станет основой macOS и iOS.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Pixar — новая эра</h2>
+        <p>
+            Джобс приобрёл небольшую студию, которая превратилась в Pixar.  
+            «История игрушек» стала первым полным компьютерным мультфильмом.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Возвращение в Apple</h2>
+        <p>
+            Apple была на грани банкротства, но Джобс вернулся в 1997 году и запустил продукты,
+            изменившие мир: iMac, iPod, iPhone, iPad, App Store.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Философия</h2>
+        <p>
+            Джобс считал, что технологии должны сочетаться с гуманитарными науками и искусством.
+            «Дизайн — это то, как вещь работает».  
+            Его девиз «Think Different» стал символом инноваций.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Наследие</h2>
+        <p>
+            Стив Джобс умер в 2011 году, но его идеи продолжают формировать цифровой мир —
+            от смартфонов до интерфейсов и интернет-магазинов.
+        </p>
+    </div>
+</div>
+
+<script>
+function toggleTheme() {
+    document.body.classList.toggle("light");
+}
+
+const cursor = document.getElementById("cursor");
+
+document.addEventListener("mousemove", e => {
+    cursor.style.left = e.clientX + "px";
+    cursor.style.top = e.clientY + "px";
+});
+
+document.querySelectorAll("a, button").forEach(el => {
+    el.addEventListener("mouseenter", () => cursor.classList.add("big"));
+    el.addEventListener("mouseleave", () => cursor.classList.remove("big"));
+});
+</script>
+
+</body>
+</html>
